@@ -3,10 +3,10 @@
 I am a Third-year **Data Science** major and **History** minor at the **University of Virginia**.
 I like projects that turn messy real-world data into something useful, from image classifiers to small web apps that run in the cloud.
 
-📫 **msm4eh@virginia.edu**
-<!-- Add your LinkedIn here, e.g.  · 🔗 [LinkedIn](https://www.linkedin.com/in/mackey-lentz) -->
+ **msm4eh@virginia.edu**
+ [LinkedIn](https://www.linkedin.com/in/mackey-lentz)
 
----
+
 
 ## Skills
 
@@ -32,11 +32,6 @@ A team project: an image classifier that sorts photos of household waste into Co
 *Flask · Docker · pytest*
 
 A containerized Flask app for uploading and browsing photos. It checks file types on upload, has a gallery view, comes with tests and runs with a single `docker run`.
-
-### [Cloud Image Upload API](https://github.com/msm4eh/case07)
-*Flask · Azure Blob Storage · Azure App Service · GitHub Actions*
-
-A REST API with upload, gallery and health endpoints that stores images in Azure Blob Storage. GitHub Actions deploys it to Azure automatically.
 
 ### [College Graduation-Rate Data Prep](https://github.com/msm4eh/data_cleaning_lab)
 *pandas · scikit-learn*
