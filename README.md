@@ -4,6 +4,7 @@ I am a Third-year **Data Science** major and **History** minor at the **Universi
 I like projects that turn messy real-world data into something useful, from image classifiers to small web apps that run in the cloud.
 
  **msm4eh@virginia.edu**
+ 
  [LinkedIn](https://www.linkedin.com/in/mackey-lentz)
 
 
